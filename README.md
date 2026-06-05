@@ -1,0 +1,2 @@
+# House-Prices-Prediction-Using-TensorFlow-Decision-Forests
+Predicting house sale prices on 79 features using TensorFlow Decision Forests (Random Forest) — zero preprocessing required, full EDA, OOB evaluation, and SHAP-style variable importance analysis. A clean, end-to-end regression pipeline using TF-DF's Random Forest model — no feature engineering, no imputation, just raw tabular data to predictions. 
